@@ -16,6 +16,7 @@ export class QueryFailedError<T extends Error = Error> extends TypeORMError {
                 .replace(/^error: /, "")
                 .replace(/^Error: /, "")
                 .replace(/^Request/, ""),
+            { cause: driverError }
         )
 
         if (driverError) {

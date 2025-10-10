@@ -4,7 +4,7 @@ export interface AbstractSqliteConnectionOptions extends BaseDataSourceOptions {
     /**
      * Database type.
      */
-    readonly type: "sqlite" | "sqlite-pooled"
+    readonly type: "sqlite" | "sqlite-pooled" | "sqlite-native"
 
     /**
      * Storage type or path to the storage.

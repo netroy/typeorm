@@ -13,7 +13,7 @@ describe("sqlite driver > busy-timeout", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                 driverSpecific: {
                     busyTimeout: 2000,
                 },

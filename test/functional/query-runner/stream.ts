@@ -58,7 +58,7 @@ describe("query runner > stream", () => {
 
                     readStream.on("data", (row) => data.push(row))
 
-                    await new Promise((ok) => readStream.once("end", ok))
+                    await new Promise<void>((ok) => readStream.once("end", ok))
 
                     expect(data).to.have.length(4)
 

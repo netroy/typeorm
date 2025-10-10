@@ -19,4 +19,14 @@ module.exports = [
         name: "sqlite-pooled-memory",
         database: ":memory:",
     },
+    {
+        type: "sqlite-native",
+        name: "sqlite-native-file",
+        database: "sqlite-native.db",
+    },
+    {
+        type: "sqlite-native",
+        name: "sqlite-native-memory",
+        database: ":memory:",
+    },
 ]

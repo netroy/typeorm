@@ -12,7 +12,7 @@ describe("github issues > #9266 queryRunner.getTable() fails if Foreign Key is s
     before(async () => {
         connections = await createTestingConnections({
             migrations: [__dirname + "/migrations/*{.js,.ts}"],
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
     })
     beforeEach(() => reloadTestingDatabases(connections))

@@ -383,6 +383,7 @@ describe("basic-lazy-relations", () => {
                         "mysql",
                         "sqlite",
                         "sqlite-pooled",
+                        "sqlite-native",
                         "postgres",
                     ]).has(connection.options.type),
                 )
@@ -417,7 +418,7 @@ describe("basic-lazy-relations", () => {
                         "mysql",
                         "sqlite",
                         "sqlite-pooled",
-
+                        "sqlite-native",
                         "postgres",
                     ]).has(connection.options.type),
                 )

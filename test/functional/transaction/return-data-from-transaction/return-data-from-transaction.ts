@@ -19,6 +19,7 @@ describe("transaction > return data from transaction", () => {
                     "mysql",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                     "postgres",
                 ], // todo: for some reasons mariadb tests are not passing here
             })),

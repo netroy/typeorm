@@ -12,7 +12,7 @@ describe("github issues > #1981 Boolean values not casted properly when used in 
         async () =>
             (connections = await createTestingConnections({
                 entities: [__dirname + "/entity/*{.js,.ts}"],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

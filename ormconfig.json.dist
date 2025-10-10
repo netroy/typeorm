@@ -48,6 +48,14 @@
   },
   {
     "skip": false,
+    "name": "sqlite-native",
+    "type": "sqlite-native",
+    "database": "./temp/sqlitedb-native.db",
+    "logging": false,
+    "relationLoadStrategy": "query"
+  },
+  {
+    "skip": false,
     "name": "postgres",
     "type": "postgres",
     "host": "localhost",

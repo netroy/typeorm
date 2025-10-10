@@ -13,7 +13,7 @@ describe("github issues > #6636 migration issues with scale & precision", () => 
         async () =>
             (connections = await createTestingConnections({
                 entities: [Test],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

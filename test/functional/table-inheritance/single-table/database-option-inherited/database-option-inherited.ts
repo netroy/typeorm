@@ -18,6 +18,7 @@ describe("table-inheritance > single-table > database-option-inherited", () => {
                     "mysql",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                 ],
             })),
     )

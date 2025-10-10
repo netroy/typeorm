@@ -12,7 +12,7 @@ describe("github issues > #2005", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [__dirname + "/entity/*{.js,.ts}"],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

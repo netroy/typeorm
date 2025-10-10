@@ -15,7 +15,7 @@ describe("github issues > #2733 should correctly handle function calls with uper
             entities: [__dirname + "/entity/MSSQLDummy{.js,.ts}"],
             schemaCreate: true,
             dropSchema: true,
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
         await reloadTestingDatabases(connections)
         await Promise.all(

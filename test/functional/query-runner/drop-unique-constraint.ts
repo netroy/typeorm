@@ -11,7 +11,7 @@ describe("query runner > drop unique constraint", () => {
     before(async () => {
         connections = await createTestingConnections({
             entities: [__dirname + "/entity/*{.js,.ts}"],
-            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled"], // mysql and sap does not supports unique constraints
+            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled", "sqlite-native"], // mysql and sap does not supports unique constraints
             schemaCreate: true,
             dropSchema: true,
         })

@@ -18,7 +18,7 @@ describe("github issues > #9770 check for referencing foreign keys when altering
         dataSources = await createTestingConnections({
             entities: [__dirname + "/entity/*{.js,.ts}"],
             migrations: [__dirname + "/migration/*{.js,.ts}"],
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             schemaCreate: true,
             dropSchema: true,
             logging: true,

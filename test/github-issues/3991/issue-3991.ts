@@ -51,7 +51,7 @@ describe("github issues > #3991 Migration keeps changing @CreateDateColumn/@Upda
         before(
             async () =>
                 (connections = await createTestingConnections({
-                    enabledDrivers: ["sqlite", "sqlite-pooled"],
+                    enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                     schemaCreate: false,
                     dropSchema: true,
                     entities: [SqlitePost],

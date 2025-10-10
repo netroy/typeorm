@@ -392,7 +392,7 @@ describe("repository > basic methods", () => {
                 connections
                     .filter(
                         (c) =>
-                            c.name === "sqlite" || c.name === "sqlite-pooled",
+                            c.name === "sqlite" || c.name === "sqlite-pooled" || c.name === "sqlite-native",
                     )
                     .map(async (connection) => {
                         if (

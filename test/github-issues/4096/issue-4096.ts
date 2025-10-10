@@ -15,7 +15,7 @@ describe("github issues > #4096 SQLite support for orUpdate", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [User],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                 schemaCreate: true,
                 dropSchema: true,
             })),

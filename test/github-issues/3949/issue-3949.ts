@@ -14,7 +14,7 @@ describe("github issues > #3949 sqlite date hydration is susceptible to corrupti
             entities: [__dirname + "/entity/*{.js,.ts}"],
             schemaCreate: true,
             dropSchema: true,
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
     })
     beforeEach(() => reloadTestingDatabases(connections))

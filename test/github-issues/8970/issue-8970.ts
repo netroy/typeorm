@@ -14,7 +14,7 @@ describe("query builder order nulls first/last", async () => {
     before(async () => {
         dataSources = await createTestingConnections({
             entities: [__dirname + "/entities/*{.js,.ts}"],
-            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled"],
+            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled", "sqlite-native"],
             schemaCreate: true,
             dropSchema: false,
         })

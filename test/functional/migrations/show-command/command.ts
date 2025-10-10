@@ -12,7 +12,7 @@ describe("migrations > show command", () => {
         async () =>
             (connections = await createTestingConnections({
                 migrations: [__dirname + "/migration/*.js"],
-                enabledDrivers: ["postgres", "sqlite", "sqlite-pooled"],
+                enabledDrivers: ["postgres", "sqlite", "sqlite-pooled", "sqlite-native"],
                 schemaCreate: true,
                 dropSchema: true,
             })),

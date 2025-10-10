@@ -21,6 +21,7 @@ describe("github issues > #2518 TreeRepository.findDescendantsTree does not load
                     "mysql",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                 ],
             })),
     )

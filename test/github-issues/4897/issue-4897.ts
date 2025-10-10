@@ -12,7 +12,7 @@ describe("github issues > #4897 [MSSQL] Enum column definition removes and recre
         async () =>
             (connections = await createTestingConnections({
                 migrations: [],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                 schemaCreate: false,
                 dropSchema: true,
                 entities: [SomeEntity],

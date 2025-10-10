@@ -14,7 +14,7 @@ describe("query builder > isolated-where", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [User],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                 isolateWhereStatements: true,
             })),
     )

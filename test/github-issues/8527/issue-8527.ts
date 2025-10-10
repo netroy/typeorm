@@ -19,6 +19,7 @@ describe("github issues > #8527 cannot clear database inside a transaction.", ()
                     "postgres",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                     "mysql",
                 ],
                 dropSchema: true,

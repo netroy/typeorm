@@ -14,7 +14,7 @@ describe("uuid-sqlite", () => {
     before(async () => {
         connections = await createTestingConnections({
             entities: [__dirname + "/entity/*{.js,.ts}"],
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
     })
     beforeEach(() => reloadTestingDatabases(connections))

@@ -25,7 +25,7 @@ describe("github issues > #10209", () => {
                 // support nested transactions reliably. The fix and the test
                 // were even reverted upstream:
                 // https://github.com/typeorm/typeorm/pull/11264
-                disabledDrivers: ["sqlite-pooled", "sqlite"],
+                disabledDrivers: ["sqlite-pooled", "sqlite", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(dataSources))

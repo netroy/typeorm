@@ -14,7 +14,7 @@ describe("github issues > #4958 getRepository returns results from another Repo"
         async () =>
             (connections = await createTestingConnections({
                 entities: [First, Second],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

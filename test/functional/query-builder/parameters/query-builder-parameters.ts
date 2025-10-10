@@ -14,7 +14,7 @@ describe("query builder > parameters", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [Example],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

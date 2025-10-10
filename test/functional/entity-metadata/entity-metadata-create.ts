@@ -14,7 +14,7 @@ describe("entity-metadata > create", () => {
         before(
             async () =>
                 (connections = await createTestingConnections({
-                    enabledDrivers: ["sqlite", "sqlite-pooled"],
+                    enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                     entities: [TestCreate],
                 })),
         )
@@ -59,7 +59,7 @@ describe("entity-metadata > create", () => {
         before(
             async () =>
                 (connections = await createTestingConnections({
-                    enabledDrivers: ["sqlite", "sqlite-pooled"],
+                    enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                     entities: [TestCreate],
                     driverSpecific: {
                         entitySkipConstructor: true,

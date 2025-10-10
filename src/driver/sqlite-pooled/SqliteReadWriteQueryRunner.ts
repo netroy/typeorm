@@ -174,7 +174,7 @@ export class SqliteReadWriteQueryRunner
         useStructuredResult = false,
     ): Promise<any> {
         if (!this.connection.isInitialized) {
-            throw new ConnectionIsNotSetError("sqlite")
+            throw new ConnectionIsNotSetError("sqlite-pooled")
         }
 
         if (this.trxDbLease) {

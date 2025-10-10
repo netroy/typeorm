@@ -81,7 +81,7 @@ describe("multi-database > basic-functionality", () => {
         before(async () => {
             connections = await createTestingConnections({
                 entities: [Answer, Category, Post, User],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })
             connections = connections.filter((connection) =>
                 connection.name.startsWith("sqlite"),

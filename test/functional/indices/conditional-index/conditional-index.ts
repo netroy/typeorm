@@ -11,7 +11,7 @@ describe("indices > conditional index", () => {
     before(async () => {
         connections = await createTestingConnections({
             entities: [__dirname + "/entity/*{.js,.ts}"],
-            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled"], // only these drivers supports conditional indices
+            enabledDrivers: ["postgres", "sqlite", "sqlite-pooled", "sqlite-native"], // only these drivers supports conditional indices
             schemaCreate: true,
             dropSchema: true,
         })

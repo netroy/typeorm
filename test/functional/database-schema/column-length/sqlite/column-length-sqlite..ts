@@ -13,7 +13,7 @@ describe("database schema > column length > sqlite", () => {
     before(async () => {
         connections = await createTestingConnections({
             entities: [Post],
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
     })
     beforeEach(() => reloadTestingDatabases(connections))

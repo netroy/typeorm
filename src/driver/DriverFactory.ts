@@ -16,6 +16,9 @@ const getDriver = async (
         case "sqlite-pooled":
             return (await import("./sqlite-pooled/SqliteReadWriteDriver"))
                 .SqliteReadWriteDriver
+        case "sqlite-native":
+            return (await import("./sqlite-native/SqliteNativeDriver"))
+                .SqliteNativeDriver
         default:
             throw new MissingDriverError(type, [
                 "mariadb",
@@ -23,6 +26,7 @@ const getDriver = async (
                 "postgres",
                 "sqlite",
                 "sqlite-pooled",
+                "sqlite-native",
             ])
     }
 }

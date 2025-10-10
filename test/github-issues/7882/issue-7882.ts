@@ -13,7 +13,7 @@ describe("github issues > #7882  .findOne reduces relations to an empty array", 
     let connections: DataSource[]
     before(async () => {
         connections = await createTestingConnections({
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             entities: [Example, ExampleText],
             schemaCreate: false,
             dropSchema: true,

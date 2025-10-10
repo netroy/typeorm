@@ -19,6 +19,7 @@ describe("github issues > #9173 missing typeorm_metadata", () => {
                 enabledDrivers: [
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                     "mysql",
                     "postgres",
                 ],

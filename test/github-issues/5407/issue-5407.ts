@@ -18,6 +18,7 @@ describe("github issues > #5407 Wrong migration created because of default colum
                     "postgres",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                 ],
                 schemaCreate: false,
                 dropSchema: true,

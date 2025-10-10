@@ -14,7 +14,7 @@ describe('github issues > #4147 `SQLITE_ERROR: near "-": syntax error` when use 
             (connections = await createTestingConnections({
                 entities: [new EntitySchema<Post>(PostSchema)],
                 dropSchema: true,
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

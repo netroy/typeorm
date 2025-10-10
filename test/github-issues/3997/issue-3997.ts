@@ -17,6 +17,7 @@ describe("github issues > #3997 synchronize=true always failing when using decim
                     "mysql",
                     "sqlite",
                     "sqlite-pooled",
+                    "sqlite-native",
                 ],
                 schemaCreate: false,
                 dropSchema: true,

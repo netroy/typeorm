@@ -225,7 +225,7 @@ export class ConnectionOptionsReader {
             }
 
             // make database path file in sqlite relative to package.json
-            if (options.type === "sqlite" || options.type === "sqlite-pooled") {
+            if (options.type === "sqlite" || options.type === "sqlite-pooled" || options.type === "sqlite-native") {
                 if (
                     typeof options.database === "string" &&
                     !isAbsolute(options.database) &&

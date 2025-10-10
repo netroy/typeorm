@@ -13,7 +13,7 @@ describe("better-sqlite3 driver > enable wal", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
                 driverSpecific: {
                     enableWAL: true,
                 },

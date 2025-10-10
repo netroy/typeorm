@@ -50,7 +50,8 @@
     "mariadb",
     "mariadb-orm",
     "sqlite",
-    "sqlite-orm"
+    "sqlite-orm",
+    "sqlite-native"
   ],
   "devDependencies": {
     "@tsconfig/node16": "^16.1.1",
@@ -62,7 +63,7 @@
     "@types/gulp-sourcemaps": "^0.0.38",
     "@types/mkdirp": "^1.0.2",
     "@types/mocha": "^10.0.1",
-    "@types/node": "^18.13.0",
+    "@types/node": "^22.18.9",
     "@types/sha.js": "^2.4.0",
     "@types/sinon": "^10.0.13",
     "@types/source-map-support": "^0.5.6",

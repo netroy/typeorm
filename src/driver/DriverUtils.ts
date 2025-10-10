@@ -17,14 +17,7 @@ export class DriverUtils {
         return [
             "sqlite",
             "sqlite-pooled",
-            "cordova",
-            "react-native",
-            "nativescript",
-            "sqljs",
-            "expo",
-            "better-sqlite3",
-            "capacitor",
-            "libsql",
+            "sqlite-native",
         ].includes(driver.options.type)
     }
 

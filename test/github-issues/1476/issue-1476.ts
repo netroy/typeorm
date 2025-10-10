@@ -17,7 +17,7 @@ describe("github issues > #1476 subqueries", () => {
         async () =>
             (connections = await createTestingConnections({
                 entities: [__dirname + "/entity/*{.js,.ts}"],
-                enabledDrivers: ["mysql", "mariadb", "sqlite", "sqlite-pooled"],
+                enabledDrivers: ["mysql", "mariadb", "sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))

@@ -13,7 +13,7 @@ describe("sqlite driver > throws an error when queried after closing connection"
         async () =>
             (connections = await createTestingConnections({
                 entities: [],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))
@@ -26,7 +26,7 @@ describe("sqlite driver > throws an error when queried after closing connection"
                 await expect(
                     connection.query("select * from sqlite_master;"),
                 ).to.rejectedWith(
-                    "Connection with sqlite database is not established. Check connection configuration.",
+                    `Connection with ${connection.driver.options.type} database is not established. Check connection configuration.`,
                 )
             }),
         ))

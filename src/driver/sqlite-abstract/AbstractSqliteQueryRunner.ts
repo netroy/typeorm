@@ -234,7 +234,7 @@ export abstract class AbstractSqliteQueryRunner
         const tableName = InstanceChecker.isTable(tableOrName)
             ? tableOrName.name
             : tableOrName
-        const sql = `SELECT * FROM "sqlite_master" WHERE "type" = 'table' AND "name" = ?1`
+        const sql = `SELECT * FROM "sqlite_master" WHERE "type" = 'table' AND "name" = ?`
         const result = await this.query(sql, [tableName])
         return result.length ? true : false
     }
@@ -1276,8 +1276,8 @@ export abstract class AbstractSqliteQueryRunner
         }${this.escapePath("sqlite_master")}`
         const query =
             tableOrIndex === "table"
-                ? `SELECT ?1 as database, ?2 as schema, * FROM ${masterTable} WHERE "type" = 'table' AND "name" = ?3`
-                : `SELECT ?1 as database, ?2 as schema, * FROM ${masterTable} WHERE "type" = 'index' AND "tbl_name" = ?3`
+                ? `SELECT ? as database, ? as schema, * FROM ${masterTable} WHERE "type" = 'table' AND "name" = ?`
+                : `SELECT ? as database, ? as schema, * FROM ${masterTable} WHERE "type" = 'index' AND "tbl_name" = ?`
 
         return this.query(query, [databaseColumn, schemaColumn, tableName])
     }

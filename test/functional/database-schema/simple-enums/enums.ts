@@ -24,6 +24,7 @@ describe("database schema > simple-enums", () => {
                 "postgres",
                 "sqlite",
                 "sqlite-pooled",
+                "sqlite-native",
             ],
         })
     })

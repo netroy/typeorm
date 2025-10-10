@@ -7,3 +7,4 @@ export type DatabaseType =
     | "mariadb"
     | "sqlite"
     | "sqlite-pooled"
+    | "sqlite-native"

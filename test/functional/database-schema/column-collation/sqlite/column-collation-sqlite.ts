@@ -13,7 +13,7 @@ describe.skip("database schema > column collation > sqlite", () => {
     before(async () => {
         connections = await createTestingConnections({
             entities: [__dirname + "/entity/*{.js,.ts}"],
-            enabledDrivers: ["sqlite", "sqlite-pooled"],
+            enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
         })
     })
     beforeEach(() => reloadTestingDatabases(connections))

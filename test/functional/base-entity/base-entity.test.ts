@@ -13,7 +13,7 @@ describe("base entity", () => {
         try {
             const dataSourceOptions = setupTestingConnections({
                 entities: [User],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })
             if (!dataSourceOptions.length) return
 
@@ -42,7 +42,7 @@ describe("base entity", () => {
         try {
             const dataSourceOptions = setupTestingConnections({
                 entities: [__dirname + "/entity/*{.js,.ts}"],
-                enabledDrivers: ["sqlite", "sqlite-pooled"],
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"],
             })
             if (!dataSourceOptions.length) return
 

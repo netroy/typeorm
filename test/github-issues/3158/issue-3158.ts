@@ -15,7 +15,7 @@ describe("github issues > #3158 Cannot run sync a second time", async () => {
                 entities: [__dirname + "/entity/*{.js,.ts}"],
                 schemaCreate: true,
                 dropSchema: true,
-                enabledDrivers: ["mysql", "mariadb", "sqlite", "sqlite-pooled"],
+                enabledDrivers: ["mysql", "mariadb", "sqlite", "sqlite-pooled", "sqlite-native"],
                 // todo(AlexMesser): check why tests are failing under postgres driver
             })),
     )

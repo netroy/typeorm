@@ -13,7 +13,7 @@ describe("github issues > #190 too many SQL variables when using setMaxResults i
         async () =>
             (connections = await createTestingConnections({
                 entities: [__dirname + "/entity/*{.js,.ts}"],
-                enabledDrivers: ["sqlite", "sqlite-pooled"], // this issue only related to sqlite
+                enabledDrivers: ["sqlite", "sqlite-pooled", "sqlite-native"], // this issue only related to sqlite
             })),
     )
     beforeEach(() => reloadTestingDatabases(connections))
