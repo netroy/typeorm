@@ -71,7 +71,7 @@ export class SqliteNativeQueryRunner extends AbstractSqliteQueryRunner {
 
         return new Promise<any>((ok, fail) => {
             try {
-                const databaseConnection = this.driver.databaseConnection as any
+                const databaseConnection = this.driver.databaseConnection
                 this.driver.connection.logger.logQuery(query, parameters, this)
                 const queryStartTime = +new Date()
                 const isInsertQuery = query.startsWith("INSERT ")
@@ -99,14 +99,9 @@ export class SqliteNativeQueryRunner extends AbstractSqliteQueryRunner {
                         lastInsertRowid = changesResult.lastInsertRowid
                     }
                 } else {
-                    // For SELECT queries
-                    if (parameters && parameters.length > 0) {
-                        const stmt = databaseConnection.prepare(query)
-                        result = stmt.all(...parameters)
-                    } else {
-                        const stmt = databaseConnection.prepare(query)
-                        result = stmt.all()
-                    }
+                    const stmt = databaseConnection.prepare(query)
+                    stmt.setReadBigInts(true)
+                    result = stmt.all(...(parameters?.length ? parameters : []))
                 }
 
                 // log slow queries if maxQueryExecution time is set

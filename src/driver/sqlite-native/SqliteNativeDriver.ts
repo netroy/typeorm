@@ -5,6 +5,7 @@ import { DriverPackageNotInstalledError } from "../../error/DriverPackageNotInst
 import { SqliteNativeQueryRunner } from "./SqliteNativeQueryRunner"
 import { DataSource } from "../../data-source/DataSource"
 import { SqliteNativeConnectionOptions } from "./SqliteNativeConnectionOptions"
+import type { ColumnMetadata } from "../../metadata/ColumnMetadata";
 import { ColumnType } from "../types/ColumnTypes"
 import { QueryRunner } from "../../query-runner/QueryRunner"
 import { AbstractSqliteDriver } from "../sqlite-abstract/AbstractSqliteDriver"
@@ -111,6 +112,17 @@ export class SqliteNativeDriver extends AbstractSqliteDriver {
         }
 
         return `${identifierHash}.${tableName}`
+    }
+
+    override prepareHydratedValue(value: any, columnMetadata: ColumnMetadata) {
+        if (typeof value === "bigint") value = Number(value)
+        if (value instanceof Uint8Array) value = Buffer.from(value)
+        return super.prepareHydratedValue(value, columnMetadata)
+    }
+
+    override preparePersistentValue(value: any, columnMetadata: ColumnMetadata) {
+        if (value instanceof Uint8Array) return Buffer.from(value);
+        return super.preparePersistentValue(value, columnMetadata);
     }
 
     // -------------------------------------------------------------------------
